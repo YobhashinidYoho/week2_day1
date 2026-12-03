@@ -1,0 +1,6 @@
+Depth,Train accuracy,Validation accuracy
+1,0.9238,0.9123
+3,0.9795,0.9298
+5,0.9941,0.9298
+10,1.0,0.9298
+None,1.0,0.9298
